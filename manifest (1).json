@@ -1,0 +1,47 @@
+{
+  "name": "Solo Leveling System - نظام التطوير الذاتي",
+  "short_name": "Solo Leveling",
+  "description": "نظام تطوير ذاتي متقدم مع نظام العقوبات والمكافآت لتتبع أهدافك وإنجازاتك اليومية",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#6b46c1",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["productivity", "lifestyle", "education"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "المهام اليومية",
+      "short_name": "المهام",
+      "description": "عرض المهام اليومية",
+      "url": "./index.html?section=daily",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "الإحصائيات",
+      "short_name": "الإحصائيات",
+      "description": "عرض الإحصائيات والإنجازات",
+      "url": "./index.html?section=stats",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "screenshots": [],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
